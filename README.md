@@ -51,7 +51,7 @@ Countries present in the map are then coloured based on their predominant colour
 
 ## Data Sources
 
-The information present on this tool is compiled from the following primary sources:
+The information present on this tool is compiled from the following sources:
 
 * [ILGA WORLD](https://database.ilga.org)
 * [TGEU](http://tgeu.org/)
@@ -67,8 +67,6 @@ If you encounter any inconsistencies or mistakes with the website or the informa
 1. Open a GitHub issue
 2. Explain the problem, making sure to include as much detail as possible.
 3. Include sources, images, or any other type of additional information that could help
-
-Corrections are heavily appreciated. If you would like to contribute to this repository, please contact me in one of the methods listed at the end of this file. Any help is appreciated.
 
 ## FAQ
 
