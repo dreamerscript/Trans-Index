@@ -97,10 +97,3 @@ This project makes use of the following assets and libraries:
 This project is licensed under the MIT License.
 
 See the LICENSE file for details.
-
----
-Contact Information:
-Email: [dreamerscript01@gmail.com](mailto:dreamerscript01@gmail.com) <br>
-Discord: @dreamerscript02
-
-Special thanks to anybody that contributes to this project!
