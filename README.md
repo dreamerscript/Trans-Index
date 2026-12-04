@@ -82,7 +82,7 @@ As of August 2026, the project currently covers a total of 177 countries and ter
 Because there is no objective way to rank these countries. Although they can be classified and ranked based on laws, the social reality of each country is unique, and therefore, I have chosen not to rank them.
 
 ### Are you taking any profit from this?
-No, the site is entirely free, and I am not gaining money from sources like ads or sponsors. Since I have coded most of the website using assistance from AI, and due to the nature of the project, I have decided to not monetise the project and to rather make it open source and publicly available for anyone to use. In any case, I might set up a donation page (like Ko-fi or BMAC) for the sole purpose of covering the domain costs, but for now, I am the only one financing this project.
+No, the site is entirely free, and I am not gaining money from sources like ads or sponsors. Since I have coded most of the website using assistance from AI, and due to the nature of the project, I have decided to not monetise the project and to rather make it open source and publicly available for anyone to use.
 
 ## Libraries Used
 
